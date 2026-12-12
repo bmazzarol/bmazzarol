@@ -18,6 +18,7 @@
     "!**/__examples__/**",
     "!**/_site/**",
     "!**/.github/**",
-    "!**/*.verified.md"
+    "!**/*.verified.md",
+    "!**/AnalyzerReleases.*.md"
   ]
 }
