@@ -394,7 +394,7 @@ cmd_workflows() {
         if git -C "$ROOT/$path" diff --cached --quiet; then
           printf '  %-32s nothing to commit\n' "$r"
         else
-          git -C "$ROOT/$path" commit --no-verify -m "chore(ci): sync workflow templates and shared config from bmazzarol/bmazzarol"
+          git -C "$ROOT/$path" commit --no-verify -m "chore: sync the shared workflow templates and config from bmazzarol/bmazzarol"
           git -C "$ROOT/$path" push origin main
           if git config -f "$ROOT/.gitmodules" --get-regexp path | grep -q "$path"; then
             git -C "$ROOT" add "$path"
