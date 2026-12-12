@@ -4,6 +4,8 @@
   //
   // MD013 (line length) is disabled: docfx articles, tables and code samples
   // legitimately run longer than 80 characters.
+  // AnalyzerReleases.*.md is read by the Roslyn release tracking analyzer,
+  // and its table syntax cannot satisfy markdownlint.
   // MD041 (first line must be a heading) is disabled: every landing page hero
   // opens with the project logo and puts the title on the next line.
   "config": {
