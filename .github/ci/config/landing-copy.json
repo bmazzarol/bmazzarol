@@ -29,6 +29,21 @@
       }
     ]
   },
+  "Firebreak": {
+    "title": "Firebreak",
+    "tagline": "Generator failures that point at the code that caused them.",
+    "description": "Located failures and Result pipelines for Roslyn source generators, so one bad declaration reports a diagnostic instead of crashing the compiler, and the good declarations still generate.",
+    "package": "Firebreak",
+    "icon": "firebreak-icon.png",
+    "gettingStarted": "articles/getting-started.html",
+    "packageReadmes": [
+      {
+        "path": "src/Firebreak/README.md",
+        "package": "Firebreak",
+        "icon": "firebreak-icon.png"
+      }
+    ]
+  },
   "Eon": {
     "title": "Eon",
     "tagline": "Say when something should run, as data.",
