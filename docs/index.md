@@ -21,7 +21,7 @@ page, worked examples, and an API reference generated from the source.
 - ![Pasted icon](images/glue-icon.png) **[Pasted](https://bmazzarol.github.io/Pasted/)** — embed text files (HTML, CSS, JavaScript) into C# source at compile time.
 - ![Polyglot Notebook icon](images/notebook-icon.png) **[Polyglot Notebook docfx Plugin](https://bmazzarol.github.io/Polyglot.Notebook.Docfx.Plugin/)** — turn Polyglot notebook cells into docfx pages, so examples stay executable.
 - ![docfx result snippets icon](images/downloadable-logo.png) **[docfx result snippets](https://bmazzarol.github.io/docfx.result-snippets/)** — show the executed output of a snippet inside a docfx page, with a downloadable copy.
-- ![Quacker icon](images/duck-icon.png) **[Quacker](https://github.com/bmazzarol/Quacker)** — compile-time duck typing for C#: call a member on a type you do not have yet.
+- ![Quacker icon](images/duck-icon.png) **[Quacker](https://bmazzarol.github.io/Quacker/)** — compile-time duck typing for C#: call a member on a type you do not have yet.
 
 ## Writing documentation
 

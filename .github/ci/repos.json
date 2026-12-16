@@ -91,10 +91,9 @@
       "name": "Quacker",
       "path": "projects/dotnet/Quacker",
       "sonarProjectKey": "bmazzarol_Quacker",
-      "docsProjectPath": null,
-      "csProjFileName": null,
-      "markdownGlobs": "\"**/*.md\" \"!LICENSE.md\" \"!node_modules/**/*.md\" \"!.github/**/*.md\"",
-      "notes": "not registered as a submodule yet; add with scripts/add-dotnet-project.nu",
+      "docsProjectPath": "Quacker.Docs",
+      "csProjFileName": "Quacker.Docs.csproj",
+      "markdownGlobs": "\"**/*.md\" \"Quacker*/**/*.md\" \"Quacker.Docs/**/*.md\" \"!LICENSE.md\" \"!node_modules/**/*.md\" \"!.github/**/*.md\"",
       "dotnetVersion": "11.0.x"
     }
   ]

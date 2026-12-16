@@ -165,13 +165,13 @@
     "title": "Quacker",
     "tagline": "Duck typing, resolved at compile time.",
     "description": "A source generator that specialises a generic method for every combination of argument types it is called with, so a member can be invoked on a type parameter the compiler never had to know about.",
-    "package": null,
+    "package": "Quacker",
     "icon": "duck-icon.png",
-    "gettingStarted": null,
+    "gettingStarted": "getting-started.html",
     "packageReadmes": [
       {
         "path": "Quacker/README.md",
-        "package": null,
+        "package": "Quacker",
         "icon": "duck-small-icon.png"
       }
     ]

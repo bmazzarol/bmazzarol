@@ -22,7 +22,7 @@ items:
       - name: docfx result snippets
         href: https://bmazzarol.github.io/docfx.result-snippets/
       - name: Quacker
-        href: https://github.com/bmazzarol/Quacker
+        href: https://bmazzarol.github.io/Quacker/
   - name: Writing documentation
     items:
       - name: Style guide
