@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/Augur/">
+    <Project Path="Augur/Augur.csproj" />
+    <Project Path="Augur.Tests/Augur.Tests.csproj" />
+    <Project Path="Augur.Docs/Augur.Docs.csproj" />
+    <Project Path="Augur.Sample/Augur.Sample.csproj" />
+  </Folder>
   <Folder Name="/Bunsen-Burner/">
     <Project Path="Bunsen-Burner/BunsenBurner.Docs/BunsenBurner.Docs.csproj" />
     <Project Path="Bunsen-Burner/BunsenBurner.Tests/BunsenBurner.Tests.csproj" />

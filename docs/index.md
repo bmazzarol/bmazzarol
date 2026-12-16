@@ -22,6 +22,7 @@ page, worked examples, and an API reference generated from the source.
 - ![Polyglot Notebook icon](images/notebook-icon.png) **[Polyglot Notebook docfx Plugin](https://bmazzarol.github.io/Polyglot.Notebook.Docfx.Plugin/)** — turn Polyglot notebook cells into docfx pages, so examples stay executable.
 - ![docfx result snippets icon](images/downloadable-logo.png) **[docfx result snippets](https://bmazzarol.github.io/docfx.result-snippets/)** — show the executed output of a snippet inside a docfx page, with a downloadable copy.
 - ![Quacker icon](images/duck-icon.png) **[Quacker](https://bmazzarol.github.io/Quacker/)** — compile-time duck typing for C#: call a member on a type you do not have yet.
+- ![Augur icon](images/augur-icon.png) **[Augur](https://bmazzarol.github.io/Augur/)** — run a method at compile time and ship the frozen result, with every call site replaced by a C# 12 interceptor.
 
 ## Writing documentation
 

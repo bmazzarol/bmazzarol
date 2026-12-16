@@ -88,6 +88,15 @@
       "dotnetVersion": "11.0.x"
     },
     {
+      "name": "Augur",
+      "path": "projects/dotnet/Augur",
+      "sonarProjectKey": "bmazzarol_Augur",
+      "docsProjectPath": "Augur.Docs",
+      "csProjFileName": "Augur.Docs.csproj",
+      "markdownGlobs": "\"**/*.md\" \"Augur*/**/*.md\" \"Augur.Docs/**/*.md\" \"!LICENSE.md\" \"!node_modules/**/*.md\" \"!.github/**/*.md\"",
+      "dotnetVersion": "11.0.x"
+    },
+    {
       "name": "Quacker",
       "path": "projects/dotnet/Quacker",
       "sonarProjectKey": "bmazzarol_Quacker",

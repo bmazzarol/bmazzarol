@@ -32,3 +32,6 @@
 	path = projects/dotnet/Firebreak
 	url = https://github.com/bmazzarol/Firebreak.git
 	branch = main
+[submodule "projects/dotnet/Augur"]
+	path = projects/dotnet/Augur
+	url = https://github.com/bmazzarol/Augur.git
