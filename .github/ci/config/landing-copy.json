@@ -164,7 +164,7 @@
   "Augur": {
     "title": "Augur",
     "tagline": "Run C# at compile time, ship the frozen result.",
-    "description": "A source generator that executes [Augur] methods during the build and rewrites every call site with the value they returned, using C# 12 interceptors, so the work happens once in the compiler instead of at runtime.",
+    "description": "A source generator that executes `[CompileTime]` methods during the build and rewrites every call site with the value they returned, using C# 12 interceptors, so the work happens once in the compiler instead of at runtime.",
     "package": "Augur",
     "icon": "augur-icon.png",
     "gettingStarted": "articles/getting-started.html",
