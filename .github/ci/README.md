@@ -61,7 +61,8 @@ script handles both.
 `docs/theme/images` holds the canonical icons, all drawn on the same 128px
 canvas by `scripts/normalise-icons.py`. Landing copy copies them into each repo
 (root icon and `Docs/images/`) so the logo a repo shows is the logo the theme
-shows.
+shows. `scripts/make-favicon.py` turns one of those icons into the
+`Docs/images/favicon.ico` the docs site serves in the browser tab.
 
 Repository secrets used:
 

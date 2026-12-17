@@ -90,5 +90,14 @@ navbar logo from that directory into its docs images folder:
 ./scripts/normalise-icons.py <png...> -o docs/theme/images
 ```
 
+Every docs site also needs a favicon for the browser tab. `make-favicon.py`
+takes a canonical icon and writes the 16, 32 and 48 pixel ICO, downsampling in
+premultiplied space so the thin parts of the art survive at tab size:
+
+```bash
+./scripts/make-favicon.py docs/theme/images/duck-icon.png \
+  projects/dotnet/Quacker/Quacker.Docs/images/favicon.ico --normalise
+```
+
 Design rule: if an element does not help the reader find something or decide
 something, remove it.
