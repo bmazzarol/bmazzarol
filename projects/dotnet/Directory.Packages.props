@@ -59,6 +59,7 @@
   </ItemGroup>
   <!-- Pinned Transitive packages -->
   <ItemGroup>
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     <PackageVersion Include="Microsoft.Build.Tasks.Git" Version="10.0.403" />
     <PackageVersion Include="System.Net.Http" Version="4.3.4" />
     <PackageVersion Include="System.Text.RegularExpressions" Version="4.3.1" />
