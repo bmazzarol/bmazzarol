@@ -78,9 +78,7 @@ runs:
           --coverage-output-format xml `
           --coverage-output coverage.xml `
           --report-xunit-trx `
-          --report-xunit-trx-filename test-results.trx `
-          --report-xunit `
-          --report-xunit-filename report.xml
+          --report-xunit-trx-filename test-results.trx
         
         ./.sonar/scanner/dotnet-sonarscanner end `
           /d:sonar.token="${{ inputs.sonarToken }}"
@@ -94,14 +92,12 @@ runs:
           --coverage-output-format xml `
           --coverage-output coverage.xml `
           --report-xunit-trx `
-          --report-xunit-trx-filename test-results.trx `
-          --report-xunit `
-          --report-xunit-filename report.xml
+          --report-xunit-trx-filename test-results.trx
     - name: Collect test reports
       id: reports
       shell: bash
       run: |
-        reports="$(find . -name 'test-results.trx' -o -name 'report.xml' -o -name 'coverage.xml' | head -20)"
+        reports="$(find . -name 'test-results.trx' -o -name 'coverage.xml' | head -20)"
         if [ -z "$reports" ]; then
           echo "::warning::No test reports were produced - skipping the artifact upload."
           echo "has_reports=false" >> "$GITHUB_OUTPUT"
@@ -116,7 +112,6 @@ runs:
         name: test-results
         path: |
           **/test-results.trx
-          **/report.xml
           **/coverage.xml
           **/*.log
     - name: Publish Test Results
