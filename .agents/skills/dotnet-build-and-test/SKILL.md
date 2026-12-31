@@ -33,7 +33,7 @@ dotnet build Cutout.Docs/Cutout.Docs.csproj    # runs docfx with --warningsAsErr
 ```bash
 dotnet test -- -ignore-exit-code 8 --coverage --coverage-output-format xml \
   --coverage-output coverage.xml --report-xunit-trx \
-  --report-xunit-trx-filename test-results.trx --report-xunit --report-xunit-filename report.xml
+  --report-xunit-trx-filename test-results.trx
 ```
 
 `coverage.xml` and `test-results.trx` are uploaded as artifacts and consumed by
