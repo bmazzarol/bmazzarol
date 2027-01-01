@@ -75,8 +75,8 @@ passed. `docs apply` and `landing apply` commit in the submodule themselves.
 ```
 
 Values are stored in the vault file or taken from the environment. Only
-`SONAR_TOKEN` and `NUGET_API_KEY` are shared; anything else belongs in the
-repo's own secrets.
+`SONAR_TOKEN`, `NUGET_API_KEY` and `NUGET_USER` are shared; anything else
+belongs in the repo's own secrets.
 
 ## Before you finish
 

@@ -1,13 +1,18 @@
 name: CD Build
-description: Builds a release and pushes it to nuget
+description: Builds a release and pushes it to nuget via Trusted Publishing (OIDC), falling back to an API key when no trusted-publisher policy exists yet
 
 inputs:
   version:
     description: Release Version
     required: true
+  nugetUser:
+    description: nuget.org profile name for Trusted Publishing (NuGet/login@v1); leave empty to fall back to nugetKey
+    required: false
+    default: ''
   nugetKey:
-    description: Nuget key
-    required: true
+    description: NuGet API key fallback, used when no Trusted Publishing policy matches this repository
+    required: false
+    default: ''
   dotnetVersion:
     description: .NET SDK channel to install, eg. 11.0.x
     required: false
@@ -29,10 +34,26 @@ runs:
           -p:ContinuousIntegrationBuild=true \
           -p:PackageVersion=${{ inputs.version }}
 
+    - name: NuGet login (Trusted Publishing)
+      if: inputs.nugetUser != ''
+      id: login
+      continue-on-error: true
+      uses: NuGet/login@v1
+      with:
+        user: ${{ inputs.nugetUser }}
+
     - name: Push to Nuget
       shell: bash
+      env:
+        LOGIN_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+        API_KEY: ${{ inputs.nugetKey }}
       run: |
+        key="${LOGIN_KEY:-$API_KEY}"
+        if [[ -z "$key" ]]; then
+          echo "No Trusted Publishing key and no API key fallback - set NUGET_USER or NUGET_API_KEY" >&2
+          exit 1
+        fi
         dotnet nuget push **\*.nupkg \
-          --api-key ${{ inputs.nugetKey }} \
+          --api-key "$key" \
           --source https://api.nuget.org/v3/index.json \
           --skip-duplicate
