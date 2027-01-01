@@ -70,8 +70,11 @@ Then register it in `.github/ci/repos.json` (`sonarProjectKey`,
 icon, `packageReadmes` paths). Without those two entries the project has no CI
 identity: workflows skip, docs are not deployed, landing copy is not written.
 
-`global.json` in the project root must contain
-`{"test": {"runner": "Microsoft.Testing.Platform"}}` - xUnit v3 here runs on MTP.
+`global.json` in the project root must contain the SDK pin
+(`{"sdk": {"version": "11.0.101", "rollForward": "latestPatch"}}`) and
+`{"test": {"runner": "Microsoft.Testing.Platform"}}` - xUnit v3 here runs on
+MTP. Copy `shell.nix` and `CONTRIBUTING.md` from an existing project as well:
+all three are byte-identical across the managed repos.
 
 Commit messages use scopes `core`, `docs` or `deps` (enforced by commitlint, both
 locally through husky and in CI).

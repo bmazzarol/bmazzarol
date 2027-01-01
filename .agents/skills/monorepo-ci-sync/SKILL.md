@@ -49,6 +49,10 @@ passed. `docs apply` and `landing apply` commit in the submodule themselves.
   (`SONAR_PROJECT_KEY`, `DOCS_PROJECT_PATH`, `CS_PROJ_FILE_NAME`,
   `MARKDOWN_GLOBS`, `DOTNET_VERSION`) come from repository variables, so a
   difference between two repos is a `repos.json` edit, not a workflow edit.
+- **`global.json`, `shell.nix` and `CONTRIBUTING.md` are byte identical across
+  repos but are not synced by this script.** Edit one copy, replicate it by
+  hand, and bump every submodule pointer in the same change; a difference
+  between two copies is drift, not customisation.
 - **Globs are ordered.** markdownlint negations only remove files already
   included, so put includes first and the `!` exclusions last.
 - **Fork pull requests cannot read secrets or variables.** CI deliberately
