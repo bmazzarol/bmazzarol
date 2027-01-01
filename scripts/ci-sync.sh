@@ -199,7 +199,7 @@ cmd_vault() {
     fi
   done
   if [[ ${#SECRET[@]} -eq 0 ]]; then
-    printf '\nSeed the vault with:\n  %s rotate SONAR_TOKEN\n  %s set NUGET_API_KEY <key>\n' "$0" "$0"
+    printf '\nSeed the vault with:\n  %s rotate SONAR_TOKEN\n  %s set NUGET_API_KEY <key>\n  %s set NUGET_USER <nuget.org-profile>\n' "$0" "$0" "$0"
     return 1
   fi
 }
