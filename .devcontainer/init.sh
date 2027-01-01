@@ -12,4 +12,7 @@ for dir in . projects/dotnet/*/; do
   if [ -f "$dir/package.json" ]; then
     (cd "$dir" && npm ci)
   fi
+  if [ -d "$dir/.husky" ]; then
+    (cd "$dir" && dotnet husky install)
+  fi
 done
