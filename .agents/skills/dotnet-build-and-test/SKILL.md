@@ -9,6 +9,26 @@ The local SDK here is 10.0.403; CI installs the channel in `DOTNET_VERSION`
 (11.0.x). A build that passes locally can still fail in CI, so reproduce CI
 failures against the same commands, not against the whole solution.
 
+## Pick the SDK first (bmazzarol/bmazzarol#18)
+
+The projects pin `Microsoft.CodeAnalysis.* 5.12`, so analyzer DLLs built
+against it are rejected by the 10.0.40x SDKs' Roslyn 5.9 (`CS9057`) - a
+failure no amount of rebuilding fixes. Build with the 11.0.101 SDK from the
+nix store instead:
+
+```bash
+export DOTNET_ROOT=/nix/store/984l2xw3k9bbysmwfc7rrsvkaa3ch3ng-dotnet-sdk-11.0.101/share/dotnet
+```
+
+The `dotnet test` host then wants a net10.0 runtime the 11 SDK does not carry
+under this machine's glibc, so run the built test executable yourself with
+the nix SDK's bundled runtime:
+
+```bash
+DOTNET_ROOT=/nix/store/lfpr6cdaykalpg36miqbmqzc2r43v5r0-dotnet-sdk-10.0.404/share/dotnet \
+  Cutout.Tests/bin/Debug/net10.0/Cutout.Tests
+```
+
 ## The loop
 
 Run from the project root, e.g. `projects/dotnet/Cutout`:
